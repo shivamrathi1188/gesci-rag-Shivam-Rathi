@@ -1,0 +1,9 @@
+# core (offline backend, evaluation, tests)
+numpy>=1.26
+scikit-learn>=1.4
+openpyxl>=3.1
+matplotlib>=3.8          # only for rag.plot
+# real stack: Gemini embeddings/generation/judge + Pinecone
+google-genai>=1.0
+pinecone>=5.0
+python-dotenv>=1.0
